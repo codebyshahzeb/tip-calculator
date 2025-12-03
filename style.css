@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient(45deg,#c31432,#240b36);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+}
+
+.maincontainer{
+    width: 350px;
+    padding: 25px;
+    background: rgba(255,255,255, 0.10);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2{
+    color: #fff;
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.price, .option, .inpt{
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+label{
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+input, select{
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.20);
+    color: white;
+    font-size: 16px;
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    border: 1px solid rgba(255,255,255,0.4);
+}
+
+select{
+    cursor: pointer;
+}
+
+input::placeholder{
+    color: rgba(255,255,255,0.7);
+}
+
+.calculator{
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    background: #c31432;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 15px;
+}
+
+.calculator:hover{
+    background: #e02c45;
+}
+
+#select option{
+    background-color: #240b36;
+}
